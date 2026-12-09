@@ -6,7 +6,7 @@ Syncflow is an open-source, self-hosted service that sits beside the third-party
 
 Your integration code stays yours. Syncflow handles the parts that break.
 
-> **Status: early design.** Nothing here is production-ready yet. We're deciding what to build first, based on what developers tell us. [Join the waitlist](https://[YOUR-LANDING-PAGE]) or [start a discussion](../../discussions).
+> **Status: early design.** Nothing here is production-ready yet. We're deciding what to build first, based on what developers tell us. [Join the waitlist](https://syncflowapp.netlify.app) or [start a discussion](https://github.com/strawhatx/syncflow/discussions).
 
 ---
 
@@ -69,7 +69,7 @@ syncflow.on("connection.unhealthy", (event) => notifyOps(event));
 Self-hosting (planned):
 
 ```bash
-git clone https://github.com/[YOUR-ORG]/syncflow
+git clone https://github.com/strawhatx/syncflow
 cd syncflow
 docker compose up -d
 ```
@@ -83,7 +83,7 @@ docker compose up -d
 - [ ] First providers: QuickBooks, Salesforce, HubSpot, Stripe, Google
 - [ ] SDKs: TypeScript, then Python, Go, C#
 
-The order depends on what you tell us. Vote or comment in [Discussions](../../discussions).
+The order depends on what you tell us. Vote or comment in [Discussions](https://github.com/strawhatx/syncflow/discussions).
 
 ## Help shape it
 
@@ -93,7 +93,7 @@ We'd love to hear:
 2. How do you find out today?
 3. What have you already built to deal with it?
 
-Open a [discussion](../../discussions) or reply on the waitlist email. Horror stories welcome.
+Open a [discussion](https://github.com/strawhatx/syncflow/discussions) or reply on the waitlist email. Horror stories welcome.
 
 ## License
 
